@@ -223,6 +223,17 @@
     </div>
   </section>
 
+  <!-- Scheduled promotions: content comes from scripts/promotions.js. -->
+  <section class="py-4" data-promotions="home" aria-labelledby="home-promotions-title" hidden>
+    <div class="container">
+      <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+        <h2 id="home-promotions-title" class="h3 mb-0">Current Offers</h2>
+        <a href="/promotions/" class="btn btn-outline-dark btn-sm">View All Promotions</a>
+      </div>
+      <div class="row g-3" data-promotions-list></div>
+    </div>
+  </section>
+
   <!-- About Section -->
 <section class="about-section py-5">
   <div class="container text-center">
@@ -763,6 +774,7 @@
   <script src="https://d3ey4dbjkt2f6s.cloudfront.net/assets/static_link/work_request_embed_snippet.js" clienthub_id="d9e1257e-2977-47ab-9813-d8b40251c361-2173338" form_url="https://clienthub.getjobber.com/client_hubs/d9e1257e-2977-47ab-9813-d8b40251c361/public/work_request/embedded_work_request_form?form_id=2173338"></script>
 
   <script src="/scripts/nav.js"></script>
+  <script src="/scripts/promotions.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
 </body>
 

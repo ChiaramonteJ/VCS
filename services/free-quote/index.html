@@ -112,7 +112,7 @@
                                 "@type":  "ListItem",
                                 "position":  2,
                                 "name":  "Services",
-                                "item":  "https://vibrantcleaningsolutionsllc.com/services/"
+                                "item":  "https://vibrantcleaningsolutionsllc.com/all-services/"
                             },
                             {
                                 "@type":  "ListItem",
@@ -145,27 +145,51 @@
                     <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="/service-area/">Service Area</a></li>
 
-                    <li class="nav-item dropdown">
+                    <li class="nav-item dropdown services-navigation">
                         <button class="nav-link dropdown-toggle" type="button"
                             id="servicesDropdown"
                             role="button"
-                            data-bs-toggle="dropdown"
+                            data-bs-toggle="dropdown" data-bs-auto-close="outside"
                             aria-expanded="false">Services</button>
-                        <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
-                            <li><a class="dropdown-item" href="/all-services/">All Services</a></li>
-                            <li><a class="dropdown-item" href="/services/free-quote/">Free Quote</a></li>
-                            <li><a class="dropdown-item" href="/services/basic-clean/">Basic Clean</a></li>
-                            <li><a class="dropdown-item" href="/services/weekly-clean/">Weekly Clean</a></li>
-                            <li><a class="dropdown-item" href="/services/bi-weekly-cleaning/">Bi-Weekly Cleaning</a></li>
-                            <li><a class="dropdown-item" href="/services/monthly-cleaning/">Monthly Cleaning</a></li>
-                            <li><a class="dropdown-item" href="/services/deep-clean/">Deep Clean</a></li>
-                            <li><a class="dropdown-item" href="/services/mini-deep-clean/">Mini Deep Clean</a></li>
-                            <li><a class="dropdown-item" href="/services/appliance-cleaning/">Appliance Cleaning</a></li>
-                            <li><a class="dropdown-item" href="/services/laundry-service/">Laundry Service</a></li>
-                            <li><a class="dropdown-item" href="/services/maintenance-cleaning/">Maintenance Cleaning</a></li>
-                            <li><a class="dropdown-item" href="/services/move-out-cleaning/">Move-Out Cleaning</a></li>
-                            <li><a class="dropdown-item" href="/promotions/giftcard/">Gift Cards</a></li>
-                        </ul>
+                        <div class="dropdown-menu services-menu" aria-labelledby="servicesDropdown">
+                            <div class="services-menu-intro">
+                                <p class="fw-semibold mb-1">Find the right cleaning for your home</p>
+                                <p class="small mb-0">Choose a cleaning type, then explore how often you would like us to visit.</p>
+                            </div>
+                            <div class="services-menu-grid">
+                                <details class="services-menu-group" open>
+                                    <summary>Cleaning types</summary>
+                                    <p class="services-menu-description">Choose the work your home needs.</p>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="/services/basic-clean/"><span class="services-menu-link-title">Basic / Maintenance Cleaning</span><span class="services-menu-link-description">Routine cleaning for everyday needs.</span></a></li>
+                                        <li><a class="dropdown-item" href="/services/deep-clean/"><span class="services-menu-link-title">Deep Cleaning</span><span class="services-menu-link-description">A thorough reset for built-up dirt.</span></a></li>
+                                        <li><a class="dropdown-item" href="/services/mini-deep-clean/"><span class="services-menu-link-title">Mini Deep Cleaning</span><span class="services-menu-link-description">Extra attention in selected areas.</span></a></li>
+                                        <li><a class="dropdown-item" href="/services/move-out-cleaning/"><span class="services-menu-link-title">Move-Out Cleaning</span><span class="services-menu-link-description">Cleaning for an empty home before turnover.</span></a></li>
+                                    </ul>
+                                </details>
+                                <details class="services-menu-group" open>
+                                    <summary>How often</summary>
+                                    <p class="services-menu-description">Choose a schedule for your cleaning.</p>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="/services/weekly-clean/"><span class="services-menu-link-title">Weekly</span><span class="services-menu-link-description">Cleaning every week.</span></a></li>
+                                        <li><a class="dropdown-item" href="/services/bi-weekly-cleaning/"><span class="services-menu-link-title">Every Two Weeks</span><span class="services-menu-link-description">Bi-weekly cleaning for regular upkeep.</span></a></li>
+                                        <li><a class="dropdown-item" href="/services/monthly-cleaning/"><span class="services-menu-link-title">Monthly</span><span class="services-menu-link-description">A cleaning visit each month.</span></a></li>
+                                    </ul>
+                                </details>
+                                <details class="services-menu-group" open>
+                                    <summary>Extras & gifts</summary>
+                                    <p class="services-menu-description">Add a service or give a clean home.</p>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="/services/appliance-cleaning/"><span class="services-menu-link-title">Appliance Cleaning</span><span class="services-menu-link-description">Detailed cleaning for kitchen appliances.</span></a></li>
+                                        <li><a class="dropdown-item" href="/promotions/giftcard/"><span class="services-menu-link-title">Gift Cards</span><span class="services-menu-link-description">Check gift card availability.</span></a></li>
+                                    </ul>
+                                </details>
+                            </div>
+                            <div class="services-menu-actions">
+                                <a href="/all-services/">Compare all services <span aria-hidden="true">&rarr;</span></a>
+                                <a href="/services/free-quote/">Get a free quote <span aria-hidden="true">&rarr;</span></a>
+                            </div>
+                        </div>
                     </li>
                     <li class="nav-item"><a class="nav-link" href="/before-after/">Before &amp; After</a></li>
                     <li class="nav-item"><a class="nav-link" href="/promotions/">Promotions</a></li>
@@ -182,7 +206,7 @@
     </nav>
 </header>
 <main id="main-content" tabindex="-1">
-<nav class="breadcrumb-nav container" aria-label="Breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="/">Home</a></li><li class="breadcrumb-item"><a href="/services/">Services</a></li><li class="breadcrumb-item active" aria-current="page">Free Quote</li></ol></nav>
+<nav class="breadcrumb-nav container" aria-label="Breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="/">Home</a></li><li class="breadcrumb-item"><a href="/all-services/">Services</a></li><li class="breadcrumb-item active" aria-current="page">Free Quote</li></ol></nav>
 
   <!-- Hero Section -->
   <section class="hero-section page-hero text-center py-5" style="position: relative;">
@@ -291,7 +315,7 @@
           <div class="card h-100">
             <div class="card-body">
               <h3 class="h6">Service Type</h3>
-              <p class="mb-0">Basic, deep, maintenance, move-out, laundry, or appliance add-ons.</p>
+              <p class="mb-0">Basic / maintenance, deep, move-out, or appliance add-ons.</p>
             </div>
           </div>
         </div>
@@ -401,114 +425,11 @@
   </section>
 
   <!-- Other Services -->
-  <section class="services-section py-5">
-    <div class="container">
-      <h2 class="text-center mb-2">Explore Other Services</h2>
-      <p class="text-center mb-4">Compare options and choose the service that fits your home best.</p>
-      <div class="row g-4">
-        <div class="col-md-6 col-lg-4">
-          <a href="/services/appliance-cleaning/" class="service-card-link">
-            <div class="card service-card h-100 text-center">
-              <div class="card-body">
-                <h3 class="h5 card-title">Appliance Cleaning</h3>
-                <p class="card-text mb-0">Detailed cleaning for ovens, refrigerators, microwaves, and more.</p>
-              </div>
-            </div>
-          </a>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <a href="/services/basic-clean/" class="service-card-link">
-            <div class="card service-card h-100 text-center">
-              <div class="card-body">
-                <h3 class="h5 card-title">Basic Clean</h3>
-                <p class="card-text mb-0">Routine maintenance cleaning for everyday freshness.</p>
-              </div>
-            </div>
-          </a>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <a href="/services/bi-weekly-cleaning/" class="service-card-link">
-            <div class="card service-card h-100 text-center">
-              <div class="card-body">
-                <h3 class="h5 card-title">Bi-Weekly Cleaning</h3>
-                <p class="card-text mb-0">Consistent bi-weekly service to keep your home in shape.</p>
-              </div>
-            </div>
-          </a>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <a href="/services/deep-clean/" class="service-card-link">
-            <div class="card service-card h-100 text-center">
-              <div class="card-body">
-                <h3 class="h5 card-title">Deep Clean</h3>
-                <p class="card-text mb-0">Extra-detailed cleaning for buildup and hard-to-reach areas.</p>
-              </div>
-            </div>
-          </a>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <a href="/services/laundry-service/" class="service-card-link">
-            <div class="card service-card h-100 text-center">
-              <div class="card-body">
-                <h3 class="h5 card-title">Laundry Service</h3>
-                <p class="card-text mb-0">Add washing, drying, folding, and organization support.</p>
-              </div>
-            </div>
-          </a>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <a href="/services/maintenance-cleaning/" class="service-card-link">
-            <div class="card service-card h-100 text-center">
-              <div class="card-body">
-                <h3 class="h5 card-title">Maintenance Cleaning</h3>
-                <p class="card-text mb-0">Protect your clean home with dependable upkeep visits.</p>
-              </div>
-            </div>
-          </a>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <a href="/services/mini-deep-clean/" class="service-card-link">
-            <div class="card service-card h-100 text-center">
-              <div class="card-body">
-                <h3 class="h5 card-title">Mini Deep Clean</h3>
-                <p class="card-text mb-0">Focused deep attention in high-use rooms and surfaces.</p>
-              </div>
-            </div>
-          </a>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <a href="/services/monthly-cleaning/" class="service-card-link">
-            <div class="card service-card h-100 text-center">
-              <div class="card-body">
-                <h3 class="h5 card-title">Monthly Cleaning</h3>
-                <p class="card-text mb-0">A monthly reset to keep your home clean and manageable.</p>
-              </div>
-            </div>
-          </a>
-        </div>
-        <div class="col-md-6 col-lg-4">
-          <a href="/services/move-out-cleaning/" class="service-card-link">
-            <div class="card service-card h-100 text-center">
-              <div class="card-body">
-                <h3 class="h5 card-title">Move-Out Cleaning</h3>
-                <p class="card-text mb-0">Comprehensive cleaning before listing, turnover, or move day.</p>
-              </div>
-            </div>
-          </a>
-        </div>
-        <div class="col-md-6 col-lg-4 mx-auto">
-          <a href="/services/weekly-clean/" class="service-card-link">
-            <div class="card service-card h-100 text-center">
-              <div class="card-body">
-                <h3 class="h5 card-title">Weekly Clean</h3>
-                <p class="card-text mb-0">Frequent recurring care for busy homes and families.</p>
-              </div>
-            </div>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
+  <section class="services-section py-5" aria-labelledby="quote-related-title"><div class="container"><h2 id="quote-related-title">Explore cleaning options</h2><div class="row g-4">
+<div class="col-md-4"><article class="service-detail-panel h-100"><h3 class="h5"><a href="/services/basic-clean/">Basic / Maintenance Cleaning</a></h3><p>Ongoing care after your initial clean, on a schedule that fits your home.</p></article></div>
+<div class="col-md-4"><article class="service-detail-panel h-100"><h3 class="h5"><a href="/services/deep-clean/">Deep Cleaning</a></h3><p>Your initial clean, including wet-wiping baseboards, doors, and door jambs.</p></article></div>
+<div class="col-md-4"><article class="service-detail-panel h-100"><h3 class="h5"><a href="/services/move-out-cleaning/">Move-Out Cleaning</a></h3><p>A detailed handoff for an empty or nearly empty home.</p></article></div>
+</div><a class="d-inline-block mt-3" href="/all-services/">Compare all cleaning services</a></div></section>
 
   </main>
 <footer id="site-footer" data-static-component="footer">

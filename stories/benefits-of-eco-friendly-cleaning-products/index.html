@@ -106,27 +106,51 @@
                     <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="/service-area/">Service Area</a></li>
 
-                    <li class="nav-item dropdown">
+                    <li class="nav-item dropdown services-navigation">
                         <button class="nav-link dropdown-toggle" type="button"
                             id="servicesDropdown"
                             role="button"
-                            data-bs-toggle="dropdown"
+                            data-bs-toggle="dropdown" data-bs-auto-close="outside"
                             aria-expanded="false">Services</button>
-                        <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
-                            <li><a class="dropdown-item" href="/all-services/">All Services</a></li>
-                            <li><a class="dropdown-item" href="/services/free-quote/">Free Quote</a></li>
-                            <li><a class="dropdown-item" href="/services/basic-clean/">Basic Clean</a></li>
-                            <li><a class="dropdown-item" href="/services/weekly-clean/">Weekly Clean</a></li>
-                            <li><a class="dropdown-item" href="/services/bi-weekly-cleaning/">Bi-Weekly Cleaning</a></li>
-                            <li><a class="dropdown-item" href="/services/monthly-cleaning/">Monthly Cleaning</a></li>
-                            <li><a class="dropdown-item" href="/services/deep-clean/">Deep Clean</a></li>
-                            <li><a class="dropdown-item" href="/services/mini-deep-clean/">Mini Deep Clean</a></li>
-                            <li><a class="dropdown-item" href="/services/appliance-cleaning/">Appliance Cleaning</a></li>
-                            <li><a class="dropdown-item" href="/services/laundry-service/">Laundry Service</a></li>
-                            <li><a class="dropdown-item" href="/services/maintenance-cleaning/">Maintenance Cleaning</a></li>
-                            <li><a class="dropdown-item" href="/services/move-out-cleaning/">Move-Out Cleaning</a></li>
-                            <li><a class="dropdown-item" href="/promotions/giftcard/">Gift Cards</a></li>
-                        </ul>
+                        <div class="dropdown-menu services-menu" aria-labelledby="servicesDropdown">
+                            <div class="services-menu-intro">
+                                <p class="fw-semibold mb-1">Find the right cleaning for your home</p>
+                                <p class="small mb-0">Choose a cleaning type, then explore how often you would like us to visit.</p>
+                            </div>
+                            <div class="services-menu-grid">
+                                <details class="services-menu-group" open>
+                                    <summary>Cleaning types</summary>
+                                    <p class="services-menu-description">Choose the work your home needs.</p>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="/services/basic-clean/"><span class="services-menu-link-title">Basic / Maintenance Cleaning</span><span class="services-menu-link-description">Routine cleaning for everyday needs.</span></a></li>
+                                        <li><a class="dropdown-item" href="/services/deep-clean/"><span class="services-menu-link-title">Deep Cleaning</span><span class="services-menu-link-description">A thorough reset for built-up dirt.</span></a></li>
+                                        <li><a class="dropdown-item" href="/services/mini-deep-clean/"><span class="services-menu-link-title">Mini Deep Cleaning</span><span class="services-menu-link-description">Extra attention in selected areas.</span></a></li>
+                                        <li><a class="dropdown-item" href="/services/move-out-cleaning/"><span class="services-menu-link-title">Move-Out Cleaning</span><span class="services-menu-link-description">Cleaning for an empty home before turnover.</span></a></li>
+                                    </ul>
+                                </details>
+                                <details class="services-menu-group" open>
+                                    <summary>How often</summary>
+                                    <p class="services-menu-description">Choose a schedule for your cleaning.</p>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="/services/weekly-clean/"><span class="services-menu-link-title">Weekly</span><span class="services-menu-link-description">Cleaning every week.</span></a></li>
+                                        <li><a class="dropdown-item" href="/services/bi-weekly-cleaning/"><span class="services-menu-link-title">Every Two Weeks</span><span class="services-menu-link-description">Bi-weekly cleaning for regular upkeep.</span></a></li>
+                                        <li><a class="dropdown-item" href="/services/monthly-cleaning/"><span class="services-menu-link-title">Monthly</span><span class="services-menu-link-description">A cleaning visit each month.</span></a></li>
+                                    </ul>
+                                </details>
+                                <details class="services-menu-group" open>
+                                    <summary>Extras & gifts</summary>
+                                    <p class="services-menu-description">Add a service or give a clean home.</p>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="/services/appliance-cleaning/"><span class="services-menu-link-title">Appliance Cleaning</span><span class="services-menu-link-description">Detailed cleaning for kitchen appliances.</span></a></li>
+                                        <li><a class="dropdown-item" href="/promotions/giftcard/"><span class="services-menu-link-title">Gift Cards</span><span class="services-menu-link-description">Check gift card availability.</span></a></li>
+                                    </ul>
+                                </details>
+                            </div>
+                            <div class="services-menu-actions">
+                                <a href="/all-services/">Compare all services <span aria-hidden="true">&rarr;</span></a>
+                                <a href="/services/free-quote/">Get a free quote <span aria-hidden="true">&rarr;</span></a>
+                            </div>
+                        </div>
                     </li>
                     <li class="nav-item"><a class="nav-link" href="/before-after/">Before &amp; After</a></li>
                     <li class="nav-item"><a class="nav-link" href="/promotions/">Promotions</a></li>
@@ -172,7 +196,7 @@
       <p>Many traditional cleaning chemicals can leave behind heavy odors, irritating residues, and airborne fumes that linger after the cleaning is finished. Eco-friendly products are often a better fit for everyday living spaces because they help reduce that harsh after-effect while still supporting a thorough clean. This is especially important in kitchens, bathrooms, bedrooms, and common areas where your family spends the most time.</p>
 
       <h2>A Better Fit for Families, Kids, and Pets</h2>
-      <p>Homes are busy environments. Children play on floors, pets rest on rugs and furniture, and families spend hours in shared living areas every day. Using gentler products can help reduce exposure to aggressive ingredients on the surfaces people touch the most. When paired with services like <a href="/services/maintenance-cleaning/">maintenance cleaning</a> or <a href="/services/weekly-clean/">weekly cleaning</a>, eco-friendly products help support a more manageable and comfortable cleaning routine.</p>
+      <p>Homes are busy environments. Children play on floors, pets rest on rugs and furniture, and families spend hours in shared living areas every day. Using gentler products can help reduce exposure to aggressive ingredients on the surfaces people touch the most. When paired with services like <a href="/services/basic-clean/">maintenance cleaning</a> or <a href="/services/weekly-clean/">weekly cleaning</a>, eco-friendly products help support a more manageable and comfortable cleaning routine.</p>
 
       <h2>Strong Cleaning Does Not Have to Mean Harsh Chemicals</h2>
       <p>One common misconception is that strong results always require strong chemical smells. In reality, consistent technique, attention to detail, and the right product choices make a major difference. For homes that need a full reset, our <a href="/services/deep-clean/">deep cleaning service</a> can address buildup and neglected areas without making harsh chemical use the default approach.</p>
@@ -181,7 +205,7 @@
       <p>There are situations where a client may specifically request stronger chemical products or where a targeted product may be appropriate for a particular issue. When that happens, we can adjust to the request. The key difference is that harsh chemicals are not our standard starting point. We use them selectively rather than treating them as the baseline for every home.</p>
 
       <h2>Eco-Friendly Cleaning Supports Long-Term Home Care</h2>
-      <p>For many households, the best cleaning plan is one that works well over time, not just for one appointment. Safer product choices, recurring visits, and a realistic cleaning schedule can make it easier to maintain your home without the discomfort that often comes with heavily scented or aggressive products. If you are comparing options, you can explore all of our <a href="/services/">cleaning services</a> to find the right fit for your schedule and priorities.</p>
+      <p>For many households, the best cleaning plan is one that works well over time, not just for one appointment. Safer product choices, recurring visits, and a realistic cleaning schedule can make it easier to maintain your home without the discomfort that often comes with heavily scented or aggressive products. If you are comparing options, you can explore all of our <a href="/all-services/">cleaning services</a> to find the right fit for your schedule and priorities.</p>
 
       <h2>Conclusion</h2>
       <p>Eco-friendly cleaning products offer a practical balance: they support a clean, refreshed home while reducing reliance on harsher chemicals. That approach fits how we want to care for our clients' spaces. At Vibrant Cleaning Solutions LLC, we focus on effective cleaning first, and we avoid harsh chemical products unless you specifically request them.</p>
@@ -192,7 +216,7 @@
         <p class="mb-3">Start with a free quote, review our service options, or contact us to talk about product preferences for your home.</p>
         <div class="d-flex flex-wrap gap-2 mb-3">
           <a href="/services/free-quote/" class="btn btn-primary">Get a Free Quote</a>
-          <a href="/services/" class="btn btn-primary">View Services</a>
+          <a href="/all-services/" class="btn btn-primary">View Services</a>
           <a href="/contact/" class="btn btn-primary">Contact Us</a>
         </div>
         <p class="mb-0 small"><a href="/stories/">Back to all stories</a></p>

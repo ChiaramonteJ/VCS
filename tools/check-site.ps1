@@ -72,6 +72,8 @@ foreach ($page in $pages) {
         if ($img.Value -notmatch '\bwidth=' -or $img.Value -notmatch '\bheight=') { $errors.Add("$rel image missing dimensions") }
         if ($img.Value -match 'hero-company-name' -and $img.Value -match 'loading="lazy"') { $errors.Add("$rel hero lazy loaded") }
     }
+    # Retired redirect pages no longer contain service booking destinations.
+    if ($redirect) { continue }
     $before = (& git -C $root show ("main:" + $rel.TrimStart('/')) 2>$null) -join [Environment]::NewLine
     foreach ($link in [regex]::Matches($before, 'https://clienthub\.getjobber\.com/[^"\s<]+')) {
         if (!$html.Contains($link.Value)) { $errors.Add("$rel removed Jobber destination $($link.Value)") }

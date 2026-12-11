@@ -155,27 +155,51 @@
                     <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="/service-area/">Service Area</a></li>
 
-                    <li class="nav-item dropdown">
+                    <li class="nav-item dropdown services-navigation">
                         <button class="nav-link dropdown-toggle" type="button"
                             id="servicesDropdown"
                             role="button"
-                            data-bs-toggle="dropdown"
+                            data-bs-toggle="dropdown" data-bs-auto-close="outside"
                             aria-expanded="false">Services</button>
-                        <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
-                            <li><a class="dropdown-item" href="/all-services/">All Services</a></li>
-                            <li><a class="dropdown-item" href="/services/free-quote/">Free Quote</a></li>
-                            <li><a class="dropdown-item" href="/services/basic-clean/">Basic Clean</a></li>
-                            <li><a class="dropdown-item" href="/services/weekly-clean/">Weekly Clean</a></li>
-                            <li><a class="dropdown-item" href="/services/bi-weekly-cleaning/">Bi-Weekly Cleaning</a></li>
-                            <li><a class="dropdown-item" href="/services/monthly-cleaning/">Monthly Cleaning</a></li>
-                            <li><a class="dropdown-item" href="/services/deep-clean/">Deep Clean</a></li>
-                            <li><a class="dropdown-item" href="/services/mini-deep-clean/">Mini Deep Clean</a></li>
-                            <li><a class="dropdown-item" href="/services/appliance-cleaning/">Appliance Cleaning</a></li>
-                            <li><a class="dropdown-item" href="/services/laundry-service/">Laundry Service</a></li>
-                            <li><a class="dropdown-item" href="/services/maintenance-cleaning/">Maintenance Cleaning</a></li>
-                            <li><a class="dropdown-item" href="/services/move-out-cleaning/">Move-Out Cleaning</a></li>
-                            <li><a class="dropdown-item" href="/promotions/giftcard/">Gift Cards</a></li>
-                        </ul>
+                        <div class="dropdown-menu services-menu" aria-labelledby="servicesDropdown">
+                            <div class="services-menu-intro">
+                                <p class="fw-semibold mb-1">Find the right cleaning for your home</p>
+                                <p class="small mb-0">Choose a cleaning type, then explore how often you would like us to visit.</p>
+                            </div>
+                            <div class="services-menu-grid">
+                                <details class="services-menu-group" open>
+                                    <summary>Cleaning types</summary>
+                                    <p class="services-menu-description">Choose the work your home needs.</p>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="/services/basic-clean/"><span class="services-menu-link-title">Basic / Maintenance Cleaning</span><span class="services-menu-link-description">Routine cleaning for everyday needs.</span></a></li>
+                                        <li><a class="dropdown-item" href="/services/deep-clean/"><span class="services-menu-link-title">Deep Cleaning</span><span class="services-menu-link-description">A thorough reset for built-up dirt.</span></a></li>
+                                        <li><a class="dropdown-item" href="/services/mini-deep-clean/"><span class="services-menu-link-title">Mini Deep Cleaning</span><span class="services-menu-link-description">Extra attention in selected areas.</span></a></li>
+                                        <li><a class="dropdown-item" href="/services/move-out-cleaning/"><span class="services-menu-link-title">Move-Out Cleaning</span><span class="services-menu-link-description">Cleaning for an empty home before turnover.</span></a></li>
+                                    </ul>
+                                </details>
+                                <details class="services-menu-group" open>
+                                    <summary>How often</summary>
+                                    <p class="services-menu-description">Choose a schedule for your cleaning.</p>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="/services/weekly-clean/"><span class="services-menu-link-title">Weekly</span><span class="services-menu-link-description">Cleaning every week.</span></a></li>
+                                        <li><a class="dropdown-item" href="/services/bi-weekly-cleaning/"><span class="services-menu-link-title">Every Two Weeks</span><span class="services-menu-link-description">Bi-weekly cleaning for regular upkeep.</span></a></li>
+                                        <li><a class="dropdown-item" href="/services/monthly-cleaning/"><span class="services-menu-link-title">Monthly</span><span class="services-menu-link-description">A cleaning visit each month.</span></a></li>
+                                    </ul>
+                                </details>
+                                <details class="services-menu-group" open>
+                                    <summary>Extras & gifts</summary>
+                                    <p class="services-menu-description">Add a service or give a clean home.</p>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="/services/appliance-cleaning/"><span class="services-menu-link-title">Appliance Cleaning</span><span class="services-menu-link-description">Detailed cleaning for kitchen appliances.</span></a></li>
+                                        <li><a class="dropdown-item" href="/promotions/giftcard/"><span class="services-menu-link-title">Gift Cards</span><span class="services-menu-link-description">Check gift card availability.</span></a></li>
+                                    </ul>
+                                </details>
+                            </div>
+                            <div class="services-menu-actions">
+                                <a href="/all-services/">Compare all services <span aria-hidden="true">&rarr;</span></a>
+                                <a href="/services/free-quote/">Get a free quote <span aria-hidden="true">&rarr;</span></a>
+                            </div>
+                        </div>
                     </li>
                     <li class="nav-item"><a class="nav-link" href="/before-after/">Before &amp; After</a></li>
                     <li class="nav-item"><a class="nav-link" href="/promotions/">Promotions</a></li>
@@ -238,7 +262,7 @@ Plainwell homeowners often want something practical rather than overcomplicated:
 <div class="card-body px-0 py-0">
 <h3 class="h5">A Good Starting Point for Most Homes</h3>
 <p class="mb-0">
-If you are not sure where to begin, <a href="/services/bi-weekly-cleaning/">bi-weekly cleaning</a> is often the most balanced option for Plainwell households. If your home needs more attention up front, a <a href="/services/deep-clean/">deep cleaning</a> can create the right baseline before moving into a recurring plan. You can also browse the full <a href="/services/">services page</a> to compare options in more detail.
+If you are not sure where to begin, <a href="/services/bi-weekly-cleaning/">bi-weekly cleaning</a> is often the most balanced option for Plainwell households. If your home needs more attention up front, a <a href="/services/deep-clean/">deep cleaning</a> can create the right baseline before moving into a recurring plan. You can also browse the full <a href="/all-services/">services page</a> to compare options in more detail.
 </p>
 </div>
 </div>
@@ -252,7 +276,6 @@ If you are not sure where to begin, <a href="/services/bi-weekly-cleaning/">bi-w
 <h2 class="text-center mb-4">Explore Cleaning Services Available in Plainwell</h2>
 <div class="d-flex flex-wrap justify-content-center gap-2">
 <a class="btn btn-outline-dark btn-sm" href="/services/basic-clean/">Basic Clean</a>
-<a class="btn btn-outline-dark btn-sm" href="/services/maintenance-cleaning/">Maintenance Cleaning</a>
 <a class="btn btn-outline-dark btn-sm" href="/services/weekly-clean/">Weekly Cleaning</a>
 <a class="btn btn-outline-dark btn-sm" href="/services/bi-weekly-cleaning/">Bi-Weekly Cleaning</a>
 <a class="btn btn-outline-dark btn-sm" href="/services/monthly-cleaning/">Monthly Cleaning</a>
@@ -300,7 +323,7 @@ For many homes in Plainwell, the right service depends less on square footage an
 <div class="col-lg-6">
 <div class="card h-100">
 <div class="card-body">
-<h3 class="h4"><a href="/services/maintenance-cleaning/">Maintenance Cleaning</a></h3>
+<h3 class="h4"><a href="/services/basic-clean/">Basic / Maintenance Cleaning</a></h3>
 <p>Maintenance cleaning is a useful option for homeowners who want dependable recurring support focused on keeping priority areas in shape over time.</p>
 <p><strong>Best fit:</strong> Homes that need steady upkeep in kitchens, bathrooms, floors, and shared spaces.</p>
 <p class="mb-0"><strong>Main benefit:</strong> Less catch-up cleaning and a more consistent day-to-day baseline.</p>
@@ -343,7 +366,7 @@ People usually start looking for house cleaning in Plainwell because their curre
 <div class="col-lg-6">
 <h2>Choosing Between Routine and Reset Cleaning</h2>
 <p>
-If your home mainly needs help staying tidy and under control, <a href="/services/basic-clean/">basic cleaning</a>, <a href="/services/maintenance-cleaning/">maintenance cleaning</a>, or <a href="/services/bi-weekly-cleaning/">bi-weekly cleaning</a> are often the best starting points.
+If your home mainly needs help staying tidy and under control, <a href="/services/basic-clean/">basic / maintenance cleaning</a> or <a href="/services/bi-weekly-cleaning/">bi-weekly cleaning</a> are often the best starting points.
 </p>
 <p class="mb-0">
 If the home feels overdue for a more complete refresh, <a href="/services/deep-clean/">deep cleaning</a> or a focused <a href="/services/mini-deep-clean/">mini deep clean</a> may be the better first step. For more frequent household traffic, <a href="/services/weekly-clean/">weekly cleaning</a> can create the most noticeable long-term relief.
@@ -426,7 +449,7 @@ These pages can help if you want to compare nearby city coverage or jump straigh
 <div class="row mt-4">
 <div class="col-md-4">
 <ul class="list-unstyled mb-0">
-<li><a href="/services/maintenance-cleaning/">Maintenance Cleaning Service</a></li>
+<li><a href="/services/basic-clean/">Maintenance Cleaning Service</a></li>
 <li><a href="/services/deep-clean/">Deep Cleaning Service</a></li>
 <li><a href="/services/bi-weekly-cleaning/">Bi-Weekly Cleaning Service</a></li>
 </ul>
@@ -440,7 +463,7 @@ These pages can help if you want to compare nearby city coverage or jump straigh
 </div>
 <div class="col-md-4">
 <ul class="list-unstyled mb-0">
-<li><a href="/services/">All Cleaning Services</a></li>
+<li><a href="/all-services/">All Cleaning Services</a></li>
 <li><a href="/service-area/">All Service Areas</a></li>
 <li><a href="/contact/">Contact Us</a></li>
 </ul>

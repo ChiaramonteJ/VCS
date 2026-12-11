@@ -1,0 +1,672 @@
+{
+    "checklists":  {
+                       "basic":  [
+                                     {
+                                         "title":  "Base details \u0026 high surfaces",
+                                         "items":  [
+                                                       "Wet-wipe and detail window sills",
+                                                       "Detail accessible light switch plates using a 4-ft ladder",
+                                                       "Detail ceiling fans reachable with a 4-ft ladder",
+                                                       "Detail cabinet exteriors in kitchens, bathrooms, and utility rooms"
+                                                   ]
+                                     },
+                                     {
+                                         "title":  "Bathrooms",
+                                         "items":  [
+                                                       "Full bathroom detail, including sinks, toilets, and mirrors",
+                                                       "Scrub and sanitize bathroom floors",
+                                                       "Hard-water treatment only when purchased as an add-on"
+                                                   ]
+                                     },
+                                     {
+                                         "title":  "Kitchen",
+                                         "items":  [
+                                                       "Full kitchen surface detail",
+                                                       "Clean stovetop, microwave, counters, and sink",
+                                                       "Clean the outside of appliances",
+                                                       "Appliance interior cleaning only when purchased as an add-on"
+                                                   ]
+                                     },
+                                     {
+                                         "title":  "Floors",
+                                         "items":  [
+                                                       "Vacuum all carpets and rugs",
+                                                       "Mop all hard flooring until clean"
+                                                   ]
+                                     }
+                                 ],
+                       "deep":  [
+                                    {
+                                        "title":  "Base detailing \u0026 high surfaces",
+                                        "items":  [
+                                                      "Wet-wipe and detail baseboards",
+                                                      "Wet-wipe and detail doors and door jambs",
+                                                      "Wet-wipe and detail window sills",
+                                                      "Detail accessible light switch plates using a 4-ft ladder",
+                                                      "Detail ceiling fans reachable with a 4-ft ladder",
+                                                      "Detail cabinet exteriors in kitchens, bathrooms, and utility rooms"
+                                                  ]
+                                    },
+                                    {
+                                        "title":  "Bathrooms",
+                                        "items":  [
+                                                      "Full bathroom detail, including sinks, toilets, and mirrors",
+                                                      "Scrub and sanitize bathroom floors",
+                                                      "Hard-water treatment only when purchased as an add-on"
+                                                  ]
+                                    },
+                                    {
+                                        "title":  "Kitchen",
+                                        "items":  [
+                                                      "Full kitchen surface detail",
+                                                      "Clean stovetop, microwave, counters, and sink",
+                                                      "Clean the outside of appliances",
+                                                      "Appliance interior cleaning only when purchased as an add-on"
+                                                  ]
+                                    },
+                                    {
+                                        "title":  "Floors",
+                                        "items":  [
+                                                      "Vacuum all carpets and rugs",
+                                                      "Mop all hard flooring until clean"
+                                                  ]
+                                    }
+                                ],
+                       "mini":  [
+                                    {
+                                        "title":  "Selected kitchen areas",
+                                        "items":  [
+                                                      "Detail agreed grease-prone surfaces and backsplash",
+                                                      "Clean sink and fixtures",
+                                                      "Focus on floor edges in the selected room"
+                                                  ]
+                                    },
+                                    {
+                                        "title":  "Selected bathroom areas",
+                                        "items":  [
+                                                      "Address soap scum in the agreed scope",
+                                                      "Clean mirrors, fixtures, sink, and toilet areas",
+                                                      "Detail selected corners and floor areas"
+                                                  ]
+                                    },
+                                    {
+                                        "title":  "Selected touchpoints",
+                                        "items":  [
+                                                      "Wipe agreed switches, handles, and frequently touched surfaces",
+                                                      "Detail selected door and trim spots",
+                                                      "Address visible buildup in priority areas"
+                                                  ]
+                                    },
+                                    {
+                                        "title":  "Selected floors",
+                                        "items":  [
+                                                      "Vacuum and mop the agreed rooms",
+                                                      "Focus on edges and corners",
+                                                      "Confirm priority tasks before the appointment"
+                                                  ]
+                                    }
+                                ],
+                       "move":  [
+                                    {
+                                        "title":  "Kitchen turnover",
+                                        "items":  [
+                                                      "Clean cabinet exteriors, counters, and sink",
+                                                      "Wipe appliance exteriors",
+                                                      "Clean floors, edges, and corners"
+                                                  ]
+                                    },
+                                    {
+                                        "title":  "Bathroom turnover",
+                                        "items":  [
+                                                      "Clean sinks, toilets, and tubs",
+                                                      "Polish mirrors and fixtures",
+                                                      "Give soap scum spot attention",
+                                                      "Clean bathroom floors"
+                                                  ]
+                                    },
+                                    {
+                                        "title":  "Room reset",
+                                        "items":  [
+                                                      "Dust accessible surfaces throughout",
+                                                      "Wipe baseboards and trim",
+                                                      "Wipe accessible closet shelves",
+                                                      "Vacuum and mop floors"
+                                                  ]
+                                    },
+                                    {
+                                        "title":  "Final touches",
+                                        "items":  [
+                                                      "Clean entryway surfaces and high-touch areas",
+                                                      "Check for remaining trash and debris",
+                                                      "Prioritize the agreed handoff checklist"
+                                                  ]
+                                    }
+                                ],
+                       "appliance":  [
+                                         {
+                                             "title":  "Oven — when selected",
+                                             "items":  [
+                                                           "Degrease the interior",
+                                                           "Detail door glass",
+                                                           "Clean racks and trays",
+                                                           "Wipe exterior surfaces"
+                                                       ]
+                                         },
+                                         {
+                                             "title":  "Refrigerator — when selected",
+                                             "items":  [
+                                                           "Wipe shelves and bins",
+                                                           "Remove interior spills",
+                                                           "Clean handles and seals",
+                                                           "Wipe exterior surfaces"
+                                                       ]
+                                         },
+                                         {
+                                             "title":  "Microwave — when selected",
+                                             "items":  [
+                                                           "Clean the interior and turntable",
+                                                           "Wipe the door and keypad",
+                                                           "Address food residue and odors"
+                                                       ]
+                                         },
+                                         {
+                                             "title":  "Dishwasher — when selected",
+                                             "items":  [
+                                                           "Clean the filter area",
+                                                           "Wipe the door and seals",
+                                                           "Address residue spots",
+                                                           "Wipe exterior surfaces"
+                                                       ]
+                                         }
+                                     ]
+                   },
+    "photos":  {
+                   "sink":  {
+                                "file":  "before-and-after-bathrrom-sink-clean.jpg",
+                                "alt":  "Bathroom sink and counter before and after cleaning by VCS",
+                                "caption":  "Bathroom sink and counter: visible residue removed from surfaces."
+                            },
+                   "toilet":  {
+                                  "file":  "before-and-after-toilet-clean.jpg",
+                                  "alt":  "Toilet before and after cleaning by VCS",
+                                  "caption":  "Toilet cleaning: attention to the bowl, seat, and surrounding details."
+                              },
+                   "shower":  {
+                                  "file":  "before-and-after-shower-clean.jpg",
+                                  "alt":  "Shower tile before and after cleaning by VCS",
+                                  "caption":  "Shower tile: a closer look at bathroom detail work. Treatment needs depend on the surface and buildup."
+                              },
+                   "fridge":  {
+                                  "file":  "before-and-after-fridge-appliance-clean.jpg",
+                                  "alt":  "Refrigerator interior before and after appliance cleaning by VCS",
+                                  "caption":  "Refrigerator interior: shelf and spill cleanup for a selected appliance."
+                              },
+                   "stove":  {
+                                 "file":  "before-and-after-stove-clean.jpg",
+                                 "alt":  "Stovetop before and after cleaning by VCS",
+                                 "caption":  "Stovetop: grease and residue cleanup around cooking surfaces."
+                             }
+               },
+    "services":  [
+                     {
+                         "slug":  "basic-clean",
+                         "title":  "Basic Cleaning",
+                         "label":  "Your regular maintenance clean",
+                         "intro":  "Keep your home consistently clean with ongoing care for kitchens, bathrooms, floors, and everyday surfaces.",
+                         "fit":  [
+                                     "Customers continuing regular service after an initial Deep Clean",
+                                     "Households choosing weekly, bi-weekly, or monthly upkeep",
+                                     "Homes that need consistent maintenance rather than another initial reset"
+                                 ],
+                         "note":  "Basic Cleaning and Maintenance Cleaning are the same service. Deep Cleaning adds wet-wiping of baseboards, doors, and door jambs; the other standard tasks are the same.",
+                         "checklist":  "basic",
+                         "excluded":  [
+                                          "Wet-wiping baseboards, doors, and door jambs; these are part of the initial Deep Clean",
+                                          "Hard-water treatment unless purchased",
+                                          "Appliance interior cleaning unless purchased",
+                                          "Work beyond the stated 4-ft ladder access limits"
+                                      ],
+                         "addons":  [
+                                        "Appliance interior cleaning for selected appliances",
+                                        "Hard-water treatment when requested and purchased",
+                                        "A Mini Deep Clean for selected priority areas, quoted separately"
+                                    ],
+                         "duration":  "Your quote includes a visit-duration estimate based on home size, condition, room priorities, and any purchased extras. A recurring visit is scoped to maintaining your clean baseline.",
+                         "pricing":  "Pricing is provided with your personalized quote. Home size, bathrooms, condition, visit frequency, and selected add-ons determine the cost.",
+                         "prepare":  [
+                                         "Clear counters and floors of loose personal items so surfaces are accessible.",
+                                         "Share entry instructions, parking details, and any rooms or surfaces needing special care.",
+                                         "Tell us about pets, product sensitivities, and household priorities before the appointment.",
+                                         "Confirm any paid add-ons before the visit."
+                                     ],
+                         "photos":  [
+                                        "sink",
+                                        "toilet"
+                                    ],
+                         "faq":  [
+                                     [
+                                         "Is Basic Cleaning the same as Maintenance Cleaning?",
+                                         "Yes. Basic is our ongoing maintenance clean. You can schedule weekly, bi-weekly, or monthly visits."
+                                     ],
+                                     [
+                                         "How is Basic different from Deep Cleaning?",
+                                         "Deep is the initial or first clean and adds wet-wiping of baseboards, doors, and door jambs. The other standard tasks are the same."
+                                     ],
+                                     [
+                                         "Are appliance interiors or hard-water treatments included?",
+                                         "They are paid add-ons and are included only when purchased."
+                                     ],
+                                     [
+                                         "Can you help me choose a schedule?",
+                                         "Yes. Share your household activity, pets, and the upkeep you handle between visits so we can recommend a frequency."
+                                     ]
+                                 ],
+                         "related":  [
+                                         "deep-clean",
+                                         "weekly-clean",
+                                         "bi-weekly-cleaning"
+                                     ]
+                     },
+                     {
+                         "slug":  "deep-clean",
+                         "title":  "Deep Cleaning",
+                         "label":  "Start with a clean baseline",
+                         "intro":  "Give your home an initial clean that prepares it for easier ongoing maintenance, with extra attention to baseboards, doors, and door jambs.",
+                         "fit":  [
+                                     "First-time customers starting service with VCS",
+                                     "Homes needing an initial reset before recurring Basic Cleaning",
+                                     "Customers returning to service after a break or requesting a fresh start"
+                                 ],
+                         "note":  "Deep Cleaning is the initial or first clean. If you choose ongoing visits afterward, Basic / Maintenance Cleaning includes the same standard tasks except wet-wiping baseboards, doors, and door jambs.",
+                         "checklist":  "deep",
+                         "excluded":  [
+                                          "Hard-water treatment unless purchased as an add-on",
+                                          "Appliance interior cleaning unless purchased as an add-on",
+                                          "Work beyond the stated 4-ft ladder access limits"
+                                      ],
+                         "addons":  [
+                                        "Appliance interior cleaning for selected appliances",
+                                        "Hard-water treatment when requested and purchased"
+                                    ],
+                         "duration":  "A duration estimate is provided with your quote. The first visit can require more time for current buildup and wet-wiping baseboards, doors, and door jambs; home size and condition determine the estimate.",
+                         "pricing":  "Your quote accounts for home size, bathrooms, existing buildup, access, and purchased add-ons. We confirm the cleaning scope and price before you book.",
+                         "prepare":  [
+                                         "Clear counters and floors of loose personal items so surfaces are accessible.",
+                                         "Share entry instructions, parking details, and any rooms or surfaces needing special care.",
+                                         "Tell us about pets, product sensitivities, and household priorities before the appointment.",
+                                         "Confirm any paid add-ons before the visit."
+                                     ],
+                         "photos":  [
+                                        "shower",
+                                        "stove"
+                                    ],
+                         "faq":  [
+                                     [
+                                         "What does Deep Cleaning add to Basic Cleaning?",
+                                         "Deep Cleaning adds wet-wiping of baseboards, doors, and door jambs. The remaining standard checklist is the same as Basic / Maintenance Cleaning."
+                                     ],
+                                     [
+                                         "Can I switch to recurring cleaning afterward?",
+                                         "Yes. After the initial Deep Clean, you can choose weekly, bi-weekly, or monthly Basic / Maintenance Cleaning."
+                                     ],
+                                     [
+                                         "Are hard-water treatment and appliance interiors included?",
+                                         "These are paid add-ons. Request them with your quote so they can be included when purchased."
+                                     ],
+                                     [
+                                         "Do I need a full Deep Clean for just a few rooms?",
+                                         "A Mini Deep Clean may be a better fit for selected rooms. Share your priorities so we can recommend the scope."
+                                     ]
+                                 ],
+                         "related":  [
+                                         "basic-clean",
+                                         "mini-deep-clean",
+                                         "appliance-cleaning"
+                                     ]
+                     },
+                     {
+                         "slug":  "mini-deep-clean",
+                         "title":  "Mini Deep Cleaning",
+                         "label":  "Extra attention where it matters",
+                         "intro":  "Refresh selected rooms with focused detail cleaning when a few priority areas need more attention than routine upkeep.",
+                         "fit":  [
+                                     "Homes with a kitchen or bathroom needing extra detail",
+                                     "Customers wanting a focused refresh between full-home visits",
+                                     "Households preparing priority rooms for guests"
+                                 ],
+                         "note":  "A Mini Deep Clean is scoped to selected rooms and agreed tasks. It does not cover the whole home by default.",
+                         "checklist":  "mini",
+                         "excluded":  [
+                                          "Whole-home deep cleaning outside the selected rooms",
+                                          "Tasks outside the agreed priority areas",
+                                          "Appliance interiors unless separately requested and purchased"
+                                      ],
+                         "addons":  [
+                                        "Selected appliance interior cleaning, quoted separately",
+                                        "A separate Basic Cleaning visit for ongoing whole-home maintenance"
+                                    ],
+                         "duration":  "Your estimate depends on the selected rooms, task list, and amount of buildup. We provide the expected visit duration with your quote.",
+                         "pricing":  "Pricing reflects the rooms and detail tasks you choose, their condition, and purchased extras. Request a quote for your selected scope.",
+                         "prepare":  [
+                                         "Clear counters and floors of loose personal items so surfaces are accessible.",
+                                         "Share entry instructions, parking details, and any rooms or surfaces needing special care.",
+                                         "Tell us about pets, product sensitivities, and household priorities before the appointment.",
+                                         "Identify your highest-priority rooms and tasks so we can agree on the focus before arrival."
+                                     ],
+                         "photos":  [
+                                        "sink",
+                                        "shower"
+                                    ],
+                         "faq":  [
+                                     [
+                                         "How many rooms are included?",
+                                         "The room count is agreed in your quote. We prioritize the rooms and tasks that matter most to you."
+                                     ],
+                                     [
+                                         "Is this the same as a full Deep Clean?",
+                                         "No. A Mini Deep Clean focuses on selected areas, while a full Deep Clean establishes a baseline across the home."
+                                     ],
+                                     [
+                                         "Can I schedule it between recurring visits?",
+                                         "Yes. A focused visit can be quoted for priority areas between your regular cleanings."
+                                     ]
+                                 ],
+                         "related":  [
+                                         "deep-clean",
+                                         "basic-clean",
+                                         "appliance-cleaning"
+                                     ]
+                     },
+                     {
+                         "slug":  "move-out-cleaning",
+                         "title":  "Move-Out Cleaning",
+                         "label":  "A cleaner handoff",
+                         "intro":  "Prepare an empty or nearly empty home for its next occupant with detailed turnover cleaning tailored to your move timeline.",
+                         "fit":  [
+                                     "Renters preparing for an end-of-lease walkthrough",
+                                     "Homeowners getting ready for a sale or handoff",
+                                     "Property owners arranging a turnover between occupants"
+                                 ],
+                         "note":  "This service works best after belongings have been removed. Share any landlord, buyer, or property checklist before booking.",
+                         "checklist":  "move",
+                         "excluded":  [
+                                          "Appliance interiors unless purchased as add-ons",
+                                          "Inside-cabinet or drawer cleaning unless separately requested and quoted",
+                                          "Tasks outside the agreed turnover checklist"
+                                      ],
+                         "addons":  [
+                                        "Selected appliance interior cleaning",
+                                        "Inside-cabinet or drawer cleaning, when requested and quoted"
+                                    ],
+                         "duration":  "The quote includes an estimated duration based on home size, condition, occupancy, and the turnover checklist. Remaining belongings and added detail tasks affect the time needed.",
+                         "pricing":  "Your personalized quote considers home size, current condition, checklist requirements, and paid extras. Share your move date and access window so we can confirm the scope.",
+                         "prepare":  [
+                                         "Remove belongings so the home is empty or nearly empty.",
+                                         "Share your move date, access instructions, and landlord or handoff checklist.",
+                                         "Confirm which appliances, cabinets, or drawers need interior cleaning.",
+                                         "Let us know if other work or moving activity will be happening during the appointment."
+                                     ],
+                         "photos":  [
+                                        "sink",
+                                        "toilet"
+                                    ],
+                         "faq":  [
+                                     [
+                                         "Should I be fully moved out first?",
+                                         "The service works best when the home is empty or nearly empty so surfaces and floors are accessible."
+                                     ],
+                                     [
+                                         "Can you work from my landlord\u0027s checklist?",
+                                         "Share it before booking so we can confirm which tasks are included and which require additional scope."
+                                     ],
+                                     [
+                                         "Are appliance and cabinet interiors included?",
+                                         "They are separately requested and quoted add-ons."
+                                     ],
+                                     [
+                                         "When should I share my move date?",
+                                         "Include your move date and preferred access window when requesting your quote so we can check availability and agree on the timing."
+                                     ]
+                                 ],
+                         "related":  [
+                                         "deep-clean",
+                                         "appliance-cleaning"
+                                     ]
+                     },
+                     {
+                         "slug":  "appliance-cleaning",
+                         "title":  "Appliance Cleaning",
+                         "label":  "A fresher kitchen starts here",
+                         "intro":  "Give selected kitchen appliances focused cleaning for grease, food residue, and interior spills.",
+                         "fit":  [
+                                     "Customers needing attention inside an oven or refrigerator",
+                                     "Households preparing kitchen appliances for guests or a move",
+                                     "Recurring clients adding appliance detail to an agreed visit"
+                                 ],
+                         "note":  "Choose one appliance or several. Your quote lists which appliances and interior or exterior tasks are included.",
+                         "checklist":  "appliance",
+                         "excluded":  [
+                                          "Whole-kitchen or whole-home cleaning outside the selected appliance scope",
+                                          "Appliances not listed in your quote",
+                                          "Inside-cabinet or drawer cleaning unless separately requested and quoted"
+                                      ],
+                         "addons":  [
+                                        "Additional selected appliances, quoted individually or together",
+                                        "Inside-cabinet cleaning when requested and quoted",
+                                        "Basic, Deep, or Move-Out Cleaning as a separate quoted service"
+                                    ],
+                         "duration":  "Estimated duration is provided with your quote and depends on the number and type of appliances, interior access, and grease or food buildup.",
+                         "pricing":  "Pricing is based on the selected appliances, their size and condition, and the tasks requested. A single appliance and a multi-appliance visit are quoted to their own scope.",
+                         "prepare":  [
+                                         "Tell us the appliance types and which interiors need attention.",
+                                         "Empty food and personal items from the selected appliance where practical; confirm preparation with us beforehand.",
+                                         "Make the appliances accessible and share any manufacturer care instructions or known issues.",
+                                         "Confirm any extra appliances or cabinet cleaning before the visit."
+                                     ],
+                         "photos":  [
+                                        "fridge",
+                                        "stove"
+                                    ],
+                         "faq":  [
+                                     [
+                                         "Do you clean appliance interiors?",
+                                         "Yes. Interior cleaning is included for the selected appliances and tasks listed in your appliance-cleaning quote."
+                                     ],
+                                     [
+                                         "Can I book just one appliance?",
+                                         "Yes. You can request one appliance or a group of selected appliances."
+                                     ],
+                                     [
+                                         "Are appliance interiors included in Basic or Deep Cleaning?",
+                                         "They are paid add-ons to those services, included only when purchased."
+                                     ],
+                                     [
+                                         "Should appliances be empty?",
+                                         "Clearing food and removable personal items where practical helps us reach the surfaces. Confirm the preparation needed for your selected appliances before your visit."
+                                     ]
+                                 ],
+                         "related":  [
+                                         "basic-clean",
+                                         "deep-clean",
+                                         "move-out-cleaning"
+                                     ]
+                     },
+                     {
+                         "slug":  "weekly-clean",
+                         "title":  "Weekly Cleaning",
+                         "label":  "Stay ahead of a busy household",
+                         "intro":  "Keep everyday mess from building up with a Basic / Maintenance clean every week.",
+                         "fit":  [
+                                     "Busy homes with children, pets, or frequent cooking",
+                                     "Customers who want frequent help maintaining a clean baseline",
+                                     "Households that prefer less catch-up cleaning between visits"
+                                 ],
+                         "note":  "This is a cleaning frequency, not a separate cleaning tier. Visits follow the Basic / Maintenance checklist. An initial Deep Clean establishes the baseline when starting service.",
+                         "checklist":  "basic",
+                         "excluded":  [
+                                          "Wet-wiping baseboards, doors, and door jambs; these are part of the initial Deep Clean",
+                                          "Hard-water treatment unless purchased",
+                                          "Appliance interior cleaning unless purchased",
+                                          "Work beyond the stated 4-ft ladder access limits"
+                                      ],
+                         "addons":  [
+                                        "Appliance interior cleaning for selected appliances",
+                                        "Hard-water treatment when requested and purchased",
+                                        "A Mini Deep Clean for selected priority areas, quoted separately"
+                                    ],
+                         "duration":  "A visit-duration estimate is provided with your quote. Home size, bathrooms, condition between visits, household activity, and add-ons affect the time required.",
+                         "pricing":  "Your quote provides personalized pricing for visits every week. Cost depends on home size, condition, cleaning priorities, visit frequency, and paid extras.",
+                         "prepare":  [
+                                         "Clear counters and floors of loose personal items so surfaces are accessible.",
+                                         "Share entry instructions, parking details, and any rooms or surfaces needing special care.",
+                                         "Tell us about pets, product sensitivities, and household priorities before the appointment.",
+                                         "Confirm any paid add-ons before the visit."
+                                     ],
+                         "photos":  [
+                                        "sink",
+                                        "toilet"
+                                    ],
+                         "faq":  [
+                                     [
+                                         "What cleaning tasks are included?",
+                                         "Visits follow the Basic / Maintenance checklist: kitchens, bathrooms, floors, and accessible detail surfaces. Wet-wiping baseboards, doors, and door jambs belongs to the initial Deep Clean."
+                                     ],
+                                     [
+                                         "Do I need a Deep Clean first?",
+                                         "The initial Deep Clean establishes a baseline. We confirm your starting scope when preparing your quote."
+                                     ],
+                                     [
+                                         "Can I change how often you visit?",
+                                         "Yes. Ask us about adjusting the frequency as your household needs change; appointment availability is confirmed when scheduling."
+                                     ],
+                                     [
+                                         "When is weekly better than every two weeks?",
+                                         "Weekly visits can suit homes with heavier daily activity, pets, or frequent cooking. Share your routine so we can recommend a fit."
+                                     ]
+                                 ],
+                         "related":  [
+                                         "basic-clean",
+                                         "bi-weekly-cleaning",
+                                         "deep-clean"
+                                     ]
+                     },
+                     {
+                         "slug":  "bi-weekly-cleaning",
+                         "title":  "Bi-Weekly Cleaning",
+                         "label":  "Find your every-two-weeks rhythm",
+                         "intro":  "Maintain your home with a Basic / Maintenance cleaning visit every two weeks, supported by your own upkeep between visits.",
+                         "fit":  [
+                                     "Households looking for regular help every two weeks",
+                                     "Customers who handle some day-to-day upkeep themselves",
+                                     "Homes continuing maintenance after an initial Deep Clean"
+                                 ],
+                         "note":  "This is a cleaning frequency, not a separate cleaning tier. Visits follow the Basic / Maintenance checklist. An initial Deep Clean establishes the baseline when starting service.",
+                         "checklist":  "basic",
+                         "excluded":  [
+                                          "Wet-wiping baseboards, doors, and door jambs; these are part of the initial Deep Clean",
+                                          "Hard-water treatment unless purchased",
+                                          "Appliance interior cleaning unless purchased",
+                                          "Work beyond the stated 4-ft ladder access limits"
+                                      ],
+                         "addons":  [
+                                        "Appliance interior cleaning for selected appliances",
+                                        "Hard-water treatment when requested and purchased",
+                                        "A Mini Deep Clean for selected priority areas, quoted separately"
+                                    ],
+                         "duration":  "A visit-duration estimate is provided with your quote. Home size, bathrooms, condition between visits, household activity, and add-ons affect the time required.",
+                         "pricing":  "Your quote provides personalized pricing for visits every two weeks. Cost depends on home size, condition, cleaning priorities, visit frequency, and paid extras.",
+                         "prepare":  [
+                                         "Clear counters and floors of loose personal items so surfaces are accessible.",
+                                         "Share entry instructions, parking details, and any rooms or surfaces needing special care.",
+                                         "Tell us about pets, product sensitivities, and household priorities before the appointment.",
+                                         "Confirm any paid add-ons before the visit."
+                                     ],
+                         "photos":  [
+                                        "sink",
+                                        "toilet"
+                                    ],
+                         "faq":  [
+                                     [
+                                         "What cleaning tasks are included?",
+                                         "Visits follow the Basic / Maintenance checklist: kitchens, bathrooms, floors, and accessible detail surfaces. Wet-wiping baseboards, doors, and door jambs belongs to the initial Deep Clean."
+                                     ],
+                                     [
+                                         "Do I need a Deep Clean first?",
+                                         "The initial Deep Clean establishes a baseline. We confirm your starting scope when preparing your quote."
+                                     ],
+                                     [
+                                         "Can I change how often you visit?",
+                                         "Yes. Ask us about adjusting the frequency as your household needs change; appointment availability is confirmed when scheduling."
+                                     ],
+                                     [
+                                         "Does bi-weekly mean twice a week?",
+                                         "Bi-weekly means one visit every two weeks. It does not mean two visits per week."
+                                     ]
+                                 ],
+                         "related":  [
+                                         "basic-clean",
+                                         "weekly-clean",
+                                         "monthly-cleaning"
+                                     ]
+                     },
+                     {
+                         "slug":  "monthly-cleaning",
+                         "title":  "Monthly Cleaning",
+                         "label":  "A regular refresh for lighter-use homes",
+                         "intro":  "Give your home a scheduled Basic / Maintenance clean each month while you handle everyday upkeep between visits.",
+                         "fit":  [
+                                     "Lighter-use homes with less daily traffic",
+                                     "Customers comfortable maintaining kitchens, bathrooms, and floors between visits",
+                                     "Households wanting occasional professional support on a recurring schedule"
+                                 ],
+                         "note":  "This is a cleaning frequency, not a separate cleaning tier. Visits follow the Basic / Maintenance checklist. An initial Deep Clean establishes the baseline when starting service.",
+                         "checklist":  "basic",
+                         "excluded":  [
+                                          "Wet-wiping baseboards, doors, and door jambs; these are part of the initial Deep Clean",
+                                          "Hard-water treatment unless purchased",
+                                          "Appliance interior cleaning unless purchased",
+                                          "Work beyond the stated 4-ft ladder access limits"
+                                      ],
+                         "addons":  [
+                                        "Appliance interior cleaning for selected appliances",
+                                        "Hard-water treatment when requested and purchased",
+                                        "A Mini Deep Clean for selected priority areas, quoted separately"
+                                    ],
+                         "duration":  "A visit-duration estimate is provided with your quote. Home size, bathrooms, condition between visits, household activity, and add-ons affect the time required.",
+                         "pricing":  "Your quote provides personalized pricing for visits each month. Cost depends on home size, condition, cleaning priorities, visit frequency, and paid extras.",
+                         "prepare":  [
+                                         "Clear counters and floors of loose personal items so surfaces are accessible.",
+                                         "Share entry instructions, parking details, and any rooms or surfaces needing special care.",
+                                         "Tell us about pets, product sensitivities, and household priorities before the appointment.",
+                                         "Confirm any paid add-ons before the visit."
+                                     ],
+                         "photos":  [
+                                        "sink",
+                                        "toilet"
+                                    ],
+                         "faq":  [
+                                     [
+                                         "What cleaning tasks are included?",
+                                         "Visits follow the Basic / Maintenance checklist: kitchens, bathrooms, floors, and accessible detail surfaces. Wet-wiping baseboards, doors, and door jambs belongs to the initial Deep Clean."
+                                     ],
+                                     [
+                                         "Do I need a Deep Clean first?",
+                                         "The initial Deep Clean establishes a baseline. We confirm your starting scope when preparing your quote."
+                                     ],
+                                     [
+                                         "Can I change how often you visit?",
+                                         "Yes. Ask us about adjusting the frequency as your household needs change; appointment availability is confirmed when scheduling."
+                                     ],
+                                     [
+                                         "Is monthly cleaning enough for my home?",
+                                         "Monthly visits work best when you handle day-to-day upkeep between appointments. Higher-traffic homes may benefit from weekly or bi-weekly cleaning."
+                                     ]
+                                 ],
+                         "related":  [
+                                         "basic-clean",
+                                         "bi-weekly-cleaning",
+                                         "deep-clean"
+                                     ]
+                     }
+                 ]
+}

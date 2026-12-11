@@ -130,27 +130,51 @@
                     <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="/service-area/">Service Area</a></li>
 
-                    <li class="nav-item dropdown">
+                    <li class="nav-item dropdown services-navigation">
                         <button class="nav-link dropdown-toggle" type="button"
                             id="servicesDropdown"
                             role="button"
-                            data-bs-toggle="dropdown"
+                            data-bs-toggle="dropdown" data-bs-auto-close="outside"
                             aria-expanded="false">Services</button>
-                        <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
-                            <li><a class="dropdown-item" href="/all-services/">All Services</a></li>
-                            <li><a class="dropdown-item" href="/services/free-quote/">Free Quote</a></li>
-                            <li><a class="dropdown-item" href="/services/basic-clean/">Basic Clean</a></li>
-                            <li><a class="dropdown-item" href="/services/weekly-clean/">Weekly Clean</a></li>
-                            <li><a class="dropdown-item" href="/services/bi-weekly-cleaning/">Bi-Weekly Cleaning</a></li>
-                            <li><a class="dropdown-item" href="/services/monthly-cleaning/">Monthly Cleaning</a></li>
-                            <li><a class="dropdown-item" href="/services/deep-clean/">Deep Clean</a></li>
-                            <li><a class="dropdown-item" href="/services/mini-deep-clean/">Mini Deep Clean</a></li>
-                            <li><a class="dropdown-item" href="/services/appliance-cleaning/">Appliance Cleaning</a></li>
-                            <li><a class="dropdown-item" href="/services/laundry-service/">Laundry Service</a></li>
-                            <li><a class="dropdown-item" href="/services/maintenance-cleaning/">Maintenance Cleaning</a></li>
-                            <li><a class="dropdown-item" href="/services/move-out-cleaning/">Move-Out Cleaning</a></li>
-                            <li><a class="dropdown-item" href="/promotions/giftcard/">Gift Cards</a></li>
-                        </ul>
+                        <div class="dropdown-menu services-menu" aria-labelledby="servicesDropdown">
+                            <div class="services-menu-intro">
+                                <p class="fw-semibold mb-1">Find the right cleaning for your home</p>
+                                <p class="small mb-0">Choose a cleaning type, then explore how often you would like us to visit.</p>
+                            </div>
+                            <div class="services-menu-grid">
+                                <details class="services-menu-group" open>
+                                    <summary>Cleaning types</summary>
+                                    <p class="services-menu-description">Choose the work your home needs.</p>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="/services/basic-clean/"><span class="services-menu-link-title">Basic / Maintenance Cleaning</span><span class="services-menu-link-description">Routine cleaning for everyday needs.</span></a></li>
+                                        <li><a class="dropdown-item" href="/services/deep-clean/"><span class="services-menu-link-title">Deep Cleaning</span><span class="services-menu-link-description">A thorough reset for built-up dirt.</span></a></li>
+                                        <li><a class="dropdown-item" href="/services/mini-deep-clean/"><span class="services-menu-link-title">Mini Deep Cleaning</span><span class="services-menu-link-description">Extra attention in selected areas.</span></a></li>
+                                        <li><a class="dropdown-item" href="/services/move-out-cleaning/"><span class="services-menu-link-title">Move-Out Cleaning</span><span class="services-menu-link-description">Cleaning for an empty home before turnover.</span></a></li>
+                                    </ul>
+                                </details>
+                                <details class="services-menu-group" open>
+                                    <summary>How often</summary>
+                                    <p class="services-menu-description">Choose a schedule for your cleaning.</p>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="/services/weekly-clean/"><span class="services-menu-link-title">Weekly</span><span class="services-menu-link-description">Cleaning every week.</span></a></li>
+                                        <li><a class="dropdown-item" href="/services/bi-weekly-cleaning/"><span class="services-menu-link-title">Every Two Weeks</span><span class="services-menu-link-description">Bi-weekly cleaning for regular upkeep.</span></a></li>
+                                        <li><a class="dropdown-item" href="/services/monthly-cleaning/"><span class="services-menu-link-title">Monthly</span><span class="services-menu-link-description">A cleaning visit each month.</span></a></li>
+                                    </ul>
+                                </details>
+                                <details class="services-menu-group" open>
+                                    <summary>Extras & gifts</summary>
+                                    <p class="services-menu-description">Add a service or give a clean home.</p>
+                                    <ul class="list-unstyled mb-0">
+                                        <li><a class="dropdown-item" href="/services/appliance-cleaning/"><span class="services-menu-link-title">Appliance Cleaning</span><span class="services-menu-link-description">Detailed cleaning for kitchen appliances.</span></a></li>
+                                        <li><a class="dropdown-item" href="/promotions/giftcard/"><span class="services-menu-link-title">Gift Cards</span><span class="services-menu-link-description">Check gift card availability.</span></a></li>
+                                    </ul>
+                                </details>
+                            </div>
+                            <div class="services-menu-actions">
+                                <a href="/all-services/">Compare all services <span aria-hidden="true">&rarr;</span></a>
+                                <a href="/services/free-quote/">Get a free quote <span aria-hidden="true">&rarr;</span></a>
+                            </div>
+                        </div>
                     </li>
                     <li class="nav-item"><a class="nav-link" href="/before-after/">Before &amp; After</a></li>
                     <li class="nav-item"><a class="nav-link" href="/promotions/">Promotions</a></li>
@@ -201,7 +225,7 @@
       <h3>Summer</h3>
       <p>Make use of the longer days to declutter outdoor spaces like your garage or backyard. Organize tools, sports equipment, and outdoor furniture for a more functional and inviting space. This is a perfect time to use our <a href="/services/weekly-clean/">Weekly Cleaning services</a> or our <a href="/services/bi-weekly-cleaning/">Bi-Weekly cleaning services</a>.</p>
       <h3>Fall</h3>
-      <p>Prepare for the cozy season by decluttering living areas and creating a warm, inviting atmosphere. Store summer items, rotate seasonal decor, and declutter to make space for indoor activities. Once your systems are in place, <a href="/services/maintenance-cleaning/">maintenance cleaning</a> can help you keep things manageable week after week.</p>
+      <p>Prepare for the cozy season by decluttering living areas and creating a warm, inviting atmosphere. Store summer items, rotate seasonal decor, and declutter to make space for indoor activities. Once your systems are in place, <a href="/services/basic-clean/">maintenance cleaning</a> can help you keep things manageable week after week.</p>
 
       <h2>Maintain Cleanliness with Smart Storage Solutions</h2>
       <p>Invest in storage solutions like bins, baskets, and shelves to keep clutter at bay. Label containers for easy access and create designated spaces for items to maintain a tidy environment. Vibrant Cleaning Solutions LLC recommends incorporating storage solutions that blend functionality with aesthetics for a harmonious space. For transitions like apartment turnovers or major home changes, a <a href="/services/move-out-cleaning/">move-out cleaning</a> can also take a major burden off your checklist.</p>
@@ -216,7 +240,7 @@
         <p class="mb-3">If you want help getting your home under control, start with a free quote or explore the cleaning services that fit your schedule and goals.</p>
         <div class="d-flex flex-wrap gap-2 mb-3">
           <a href="/services/free-quote/" class="btn btn-primary">Get a Free Quote</a>
-          <a href="/services/" class="btn btn-primary">View Services</a>
+          <a href="/all-services/" class="btn btn-primary">View Services</a>
           <a href="/contact/" class="btn btn-primary">Contact Us</a>
         </div>
         <p class="mb-0 small"><a href="/stories/">Back to all stories</a></p>
